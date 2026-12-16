@@ -4,7 +4,7 @@
 >
 > **I Fight Monsters Game** is a turn-based battle game inspired by Pokémon and set on the IFMG Bambuí campus, built as the final project for the Object-Oriented Programming course. The player explores the campus map, talks to NPCs and battles a rival with animated attacks. All artwork was drawn by Miguel Teixeira.
 >
-> **Tech:** Java · Swing / AWT (Graphics2D) · OOP (inheritance, polymorphism, encapsulation)
+> **Tech:** Java · Swing / AWT (Graphics2D) · OOP (inheritance, polymorphism, encapsulation) <br>
 > **Authors:** Miguel Teixeira & Lucas Abjaud
 
 ## Descrição do Projeto
